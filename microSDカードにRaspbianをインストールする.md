@@ -6,14 +6,15 @@ Raspbianのインストールには2通りの方法がある。
 公式では、初心者向けとして前者の方法が勧められているが、前者の方法だと1時間ほど時間が掛かるので、ここでは後者の方法を紹介。
 
 
-## OSイメージをダウンロード
+## RaspbianのOSイメージをダウンロード
 https://www.raspberrypi.org/downloads/
 
-画像  
+![Raspbian](https://github.com/rpi-mokumoku-org/hands-on/blob/images/sdcard/raspbian1.jpg?raw=true "Raspbian")
 **Raspbian** を選択
 
+![image](https://github.com/rpi-mokumoku-org/hands-on/blob/images/sdcard/raspbian2.jpg?raw=true "image")
 **Raspbian Stretch with desktop and recommended software** の **Download ZIP** からファイルをダウンロード  
-ファイルサイズが大きいのと、恐らくファイルサーバー側の回線が貧弱なため完了までに1時間ほど掛かる。
+ファイルサイズが大きいのと、恐らくファイルサーバー側の回線が貧弱なため完了までに1時間ほど掛かる。  
 
 
 ## microSDカードをフォーマットする
@@ -22,7 +23,25 @@ https://www.raspberrypi.org/downloads/
 https://www.sdcard.org/downloads/formatter_4/  
 
 ### SDCardFormatterをつかってSDカードをフォーマット
-あああ
+画像
+microSDカードが認識されているドライブを選択してフォーマットする
+
+## ラズパイを起動
+
+### 接続を確認
+- microSDカードが挿入済み
+- 無線マウス・キーボード（受信端子）がUSBソケットに接続済み
+- ディスプレイがHDMIソケットに接続済
+
+### ACアダプターを電源に接続
+
+## 起動
+国言語タイムゾーン
+Piユーザーのパスワード
+Wifi
+パッケージのアップデート（sudo api-get upgrade update）
+Reboot
+
 
 
 
